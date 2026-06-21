@@ -1,5 +1,6 @@
 
-![Project Banner](./assets/assistatn.png)
+![Project Banner](./assistatn.png)
+
 **Multimodal RAG Chatbot** is an intelligent document-based AI assistant designed to process and understand multiple data formats, including PDFs, Word documents, text files, and images.
 It leverages **Retrieval-Augmented Generation (RAG)** to retrieve contextually relevant information from uploaded content and generate precise, knowledge-grounded responses.
 The system integrates **document parsing, text chunking, embeddings, vector search, and large language model inference** to deliver an efficient conversational experience.
