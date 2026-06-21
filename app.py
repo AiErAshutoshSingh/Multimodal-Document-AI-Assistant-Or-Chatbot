@@ -21,7 +21,7 @@ logging.basicConfig(level=logging.INFO)
 # =========================
 # Streamlit page config
 # =========================
-st.set_page_config(page_title="Groq Document Chatbot", layout="wide")
+st.set_page_config(page_title="AI Driven  Document Chatbot", layout="wide")
 
 # =========================
 # Prompt
